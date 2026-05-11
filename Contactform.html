@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+            margin: auto;
+            width: 500px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        h1{
+            text-align: center;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: rgb(122, 11, 108);
+            color: white;
+            background-size: 100%;
+            text-indent: 8px;
+            padding: 10px solid gray;
+            justify-content: center;
+            margin: 0;
+            border: 5px solid black;
+        }
+        body{
+            margin: 0;
+            justify-content: center;
+            background-color: plum;
+            font-size: 17px;
+            padding: 10px;
+            word-spacing: 10px;
+            background: linear-gradient(purple pink);
+        }
+        textarea{
+            width: 100%;
+            border-radius: 6px;
+           border:2px solid grey;
+            padding: 8px solid #ccc;
+            margin-top: 5px;
+        }
+        label{
+            display: block;
+            margin-top: 10px;
+        }
+            input,select{
+                width: 100%;
+                background-color: #f9f9f9;
+                border: 2px solid grey;
+                padding: 8px solid #ccc;
+                text-indent: center;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size: medium;
+                word-spacing: 200px;
+                border-radius: 6px ;
+                font-weight: bold;
+                margin-top: 5px;
+            
+            }
+             input[type="submit"]{
+                background-color: purple;
+                border: none;
+                color: white;
+                display: auto;
+                font-weight: bold;
+                width: 100%;
+                padding: 12px;
+            }
+             input[type="submit"]:hover{
+                color: darkviolet;
+            }
+    
+    </style>
+</head>
+<body>
+    <h1>CONTACT INFORMATION</h1>
+     <br><br><br>
+    <form action="">
+        <label>Name: </label>
+            <input type="text">
+            <br><br>
+
+        <label>Email:</label> 
+            <input type="email">
+        <br><br>
+        <label>Phone no:</label>
+            <input type="tel">
+            <br><br>
+    
+         <label>Message Us:</label><br>
+        <textarea  rows="6" cols="300"></textarea>
+            <br><br>
+
+    <label>Subjects:</label>
+            <select name="Subjects" id="subject">
+                <option value="">Select Subjects</option>
+                <option value="urdu">URDU</option>
+                <option value="english">ENGLISH</option>
+                <option value="maths">MATHS</option>
+                <option value="physics">PHYSICS</option>
+                <option value="biology">BIOLOGY</option>
+            </select>
+        <br><br>
+        <br><br>
+        <input type="submit" >
+
+    </form>
+</body>
+</html>
